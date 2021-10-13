@@ -1,5 +1,3 @@
-## Define the Relationship
-
 # Group Members
 [Nate Sheridan](https://github.com/natesheridan/) & [Elise Beall](https://github.com/elisebeall/)
 Schedule
