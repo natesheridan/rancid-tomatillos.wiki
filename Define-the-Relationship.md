@@ -3,36 +3,33 @@
 # Group Members
 [Nate Sheridan](https://github.com/natesheridan/) & [Elise Beall](https://github.com/elisebeall/)
 Schedule
+* Afternoons & Evenings are set aside for work time unless otherwise specified.
 
-10/13
-10/14
-10/15
-10/16
-10/17
-10/18
-10/19
-10/20
-10/21
-10/22
-10/23
-10/24
-10/25
+# Communication
+* We will communicate via Slack if anything that might disrupt our schedule arises.
 
-Communication
+# Workload
+* We will stick to paired coding unless we feel like we need a break.
 
-Workload
+# Workflow
+* Commits are atomic and frequent.  Communication is key.
 
-Workflow
+# Breaks
+* We will take a five or ten minute break every hour.
 
-Breaks
+# Feedback
+* We will try our best to offend each other.
 
-Feedback
+# Productive Work
+* Struggle is great, but we won't spend excessive time struggling without trying other things like: splitting up, asking people on Slack, and then possibly going to study hall or asking rocks/mentors.
 
-Productive Work
+# Growth Mindset
+* We will approach problems as not just something to be solved, but as a way to learn how it's best solved.
 
-Growth Mindset
-
-Project Management Tools
+# Project Management Tools
+* Github
+* Figma
+* [Live Code Share](http://live.n8s.pw/codemirror/#-MlvTp8NoIAOpjziQMBc)
 
 Additional Comments
 
