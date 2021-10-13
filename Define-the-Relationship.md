@@ -1,6 +1,7 @@
 # Group Members
 [Nate Sheridan](https://github.com/natesheridan/) & [Elise Beall](https://github.com/elisebeall/)
-Schedule
+
+# Schedule
 * Afternoons & Evenings are set aside for work time unless otherwise specified.
 
 # Communication
