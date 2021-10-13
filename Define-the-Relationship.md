@@ -26,28 +26,10 @@
 * We will approach problems as not just something to be solved, but as a way to learn how it's best solved.
 
 # Project Management Tools
-* Github
-* Figma
+* [Github](https://github.com/natesheridan/rancid-tomatillos/projects)
+* [Figma](https://www.figma.com/file/FyVA4fOVRqHQpAjgPWBRzT/Untitled?node-id=0%3A1)
 * [Live Code Share](http://live.n8s.pw/codemirror/#-MlvTp8NoIAOpjziQMBc)
 
-Additional Comments
 
-Home
-Component Architecture
-Define the Relationship
-Group Members
-Schedule
-Communication
-Workload
-Workflow
-Breaks
-Feedback
-Productive Work
-Growth Mindset
-Project Management Tools
-Additional Comments
-Design Inspiration
-Wireframe
-Clone this wiki locally
 
 	
